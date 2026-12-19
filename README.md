@@ -8,6 +8,7 @@ A personal workout tracker for reverse pyramid training (RPT). It's a plain web 
 - **Suggestions (double progression):** hit the top of a set's rep range and it tells you to add weight next time. Otherwise, keep the weight and beat your reps. For RPT, the back-off sets are suggested about 10% lighter each.
 - **History:** every saved workout, with edit and delete.
 - **Progress:** a chart of your top set over time for each lift, plus your best estimated 1-rep max.
+- **Timed exercises:** walking/cardio and mobility log minutes (and miles for cardio).
 - **Program:** edit workouts, exercises, rep ranges and weight jumps. Back up and restore your data.
 
 ## Files
@@ -32,6 +33,10 @@ python3 -m http.server 8000
 ```
 
 Then open http://localhost:8000.
+
+## Updating the program
+
+The starting program lives in `DEFAULT_PROGRAM` in `app.js`. After changing it, bump `TEMPLATE_VERSION`. Phones that haven't customised their program pick it up automatically. Phones that have get a "Load new program" prompt on the Today tab. Logged history is never touched.
 
 ## Your data
 
